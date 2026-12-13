@@ -1,0 +1,19 @@
+# Real evidence contains tester contact details — never commit it.
+# Keep names/emails and your filled-in logs in private/ (see templates).
+private/
+*.private.*
+evidence-real/
+*-real.md
+*-real.csv
+
+# Local exports of a filled-in pack
+exports/
+*.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
