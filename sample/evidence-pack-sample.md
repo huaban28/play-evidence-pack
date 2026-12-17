@@ -7,7 +7,8 @@
 
 ```
 Evidence Pack · com.example.app · Closed test 2026-11-25 → 2026-12-09
-Testers opted in: 14 (≥12 ✓) · Active ≥3 days: 11 · Feedback entries: 17
+Testers opted in: 14 · Continuously opted in ≥14 days by Dec 9: at most 3 (only Nov 25 joiners can qualify) · Active ≥3 days: 11 · Feedback entries: 17
+⚠️ This sample does NOT yet meet the application requirement (12 testers continuously opted in for 14 days) — engagement is listed separately from the eligibility gate.
 Builds shipped during window: 3 · Feedback→change links: 6
 ```
 
@@ -58,7 +59,7 @@ logged with disposition in the full pack.
 ## Production application draft (excerpt, from the evidence above)
 
 > *How did you recruit testers?* Reciprocal testing communities plus
-> existing users; 14 opted in, 11 active on ≥3 days (activity log above).
+> existing users; 14 opted in; at most 3 continuously opted in ≥14 days so far — not yet eligible to apply. 11 active on ≥3 days (activity log above).
 >
 > *What feedback did you receive, and what did you change because of it?*
 > 17 feedback entries during the window; 6 led to shipped changes (listed
